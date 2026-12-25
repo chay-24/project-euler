@@ -9,6 +9,7 @@ Solutions to [Project Euler](https://projecteuler.net) problems in Go
 | # | Problem | Solution |
 |--:|---------|----------|
 | 1 | [Multiples of 3 or 5](https://projecteuler.net/problem=1) | [p001](problems/p001/) |
+| 2 | [Even Fibonacci Numbers](https://projecteuler.net/problem=2) | [p002](problems/p002/) |
 
 ## Usage
 
