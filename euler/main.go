@@ -12,12 +12,14 @@ import (
 
 	"github.com/chay-24/project-euler/problems/p001"
 	"github.com/chay-24/project-euler/problems/p002"
+	"github.com/chay-24/project-euler/problems/p003"
 )
 
 // solutions maps each problem number to the function that solves it.
 var solutions = map[int]func() int{
 	1: p001.Solve,
 	2: p002.Solve,
+	3: p003.Solve,
 }
 
 func main() {
